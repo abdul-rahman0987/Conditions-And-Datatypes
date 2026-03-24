@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <body>
+        <button onclick="myfunction()">Try it</button>
+        <p id="hour"></p>
+        <p id="greet"></p>
+
+        <script>
+            var banana= "hey"
+
+            function myfunction(){
+                var greetings;
+                var time= new Date().getHours();
+
+                if (time<10){
+                    greetings= "Good morning"
+                }
+                else if(time<20){
+                    greetings="Good day"
+                }
+                else(greeting="Good evening")
+
+                document.getElementById("hour").innerHTML="curent hour is: "+ time+ ":00";
+                document.getElementById("greet").innerHTML= greetings
+                
+            }
+        </script>
+    </body>
+</html>
